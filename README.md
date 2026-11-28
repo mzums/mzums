@@ -32,7 +32,7 @@
 ## XKCD for today
 
 <!--XKCD:START-->
-![Cesium Atom](https://imgs.xkcd.com/comics/cesium_atom.png)
+![Tiny Squirrels](https://imgs.xkcd.com/comics/tiny_squirrels.png)
 
-[Cesium Atom](https://xkcd.com/3329) — *We've all chipped in to buy the retiring committee chair a gold-plated cesium atom.*
+[Tiny Squirrels](https://xkcd.com/3330) — *It's actually an open question why squirrels are so rare. Some theories of the vacuum suggest there should be enormous numbers of them at every point in empty space; it's hard to get the equations to cancel out and produce the observed small number.*
 <!--XKCD:END-->
