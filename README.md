@@ -32,7 +32,7 @@
 ## XKCD for today
 
 <!--XKCD:START-->
-![Tiny Squirrels](https://imgs.xkcd.com/comics/tiny_squirrels.png)
+![Home Advice](https://imgs.xkcd.com/comics/home_advice.png)
 
-[Tiny Squirrels](https://xkcd.com/3330) — *It's actually an open question why squirrels are so rare. Some theories of the vacuum suggest there should be enormous numbers of them at every point in empty space; it's hard to get the equations to cancel out and produce the observed small number.*
+[Home Advice](https://xkcd.com/3331) — *'Hi, I can recommend the sprinkler model I used when I had that same problem with a wooden crate in my basement.'*
 <!--XKCD:END-->
