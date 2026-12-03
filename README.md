@@ -32,7 +32,7 @@
 ## XKCD for today
 
 <!--XKCD:START-->
-![Home Advice](https://imgs.xkcd.com/comics/home_advice.png)
+![Dark Water](https://imgs.xkcd.com/comics/dark_water.png)
 
-[Home Advice](https://xkcd.com/3331) — *'Hi, I can recommend the sprinkler model I used when I had that same problem with a wooden crate in my basement.'*
+[Dark Water](https://xkcd.com/3332) — *The universe is darker than your body is wet, and the universe contains more dark matter than water, but the fraction of the universe that's water is much larger than the fraction of your body that's dark matter.*
 <!--XKCD:END-->
