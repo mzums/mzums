@@ -32,7 +32,7 @@
 ## XKCD for today
 
 <!--XKCD:START-->
-![Dark Water](https://imgs.xkcd.com/comics/dark_water.png)
+![Canal Construction](https://imgs.xkcd.com/comics/canal_construction.png)
 
-[Dark Water](https://xkcd.com/3332) — *The universe is darker than your body is wet, and the universe contains more dark matter than water, but the fraction of the universe that's water is much larger than the fraction of your body that's dark matter.*
+[Canal Construction](https://xkcd.com/3333) — *It was put back in place fairly quickly after the canal was constructed, but after a few incidents over the years, there are now signs warning passengers transiting the canal not to grab the North America side and yank firmly.*
 <!--XKCD:END-->
