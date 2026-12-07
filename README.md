@@ -32,7 +32,7 @@
 ## XKCD for today
 
 <!--XKCD:START-->
-![Canal Construction](https://imgs.xkcd.com/comics/canal_construction.png)
+![Metacleaner](https://imgs.xkcd.com/comics/metacleaner.png)
 
-[Canal Construction](https://xkcd.com/3333) — *It was put back in place fairly quickly after the canal was constructed, but after a few incidents over the years, there are now signs warning passengers transiting the canal not to grab the North America side and yank firmly.*
+[Metacleaner](https://xkcd.com/3334) — *UPDATE: I'm reading the metacleaner's maintenance manual and I've learned something very upsetting.*
 <!--XKCD:END-->
