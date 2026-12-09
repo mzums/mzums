@@ -32,7 +32,7 @@
 ## XKCD for today
 
 <!--XKCD:START-->
-![Metacleaner](https://imgs.xkcd.com/comics/metacleaner.png)
+![Restrictions](https://imgs.xkcd.com/comics/restrictions.png)
 
-[Metacleaner](https://xkcd.com/3334) — *UPDATE: I'm reading the metacleaner's maintenance manual and I've learned something very upsetting.*
+[Restrictions](https://xkcd.com/3335) — *Making them do age verification is silly enough, but the real insult is giving them a CAPTCHA full of Earth objects that they barely remember.*
 <!--XKCD:END-->
