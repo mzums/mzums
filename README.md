@@ -32,7 +32,7 @@
 ## XKCD for today
 
 <!--XKCD:START-->
-![Bank Exchange](https://imgs.xkcd.com/comics/bank_exchange.png)
+![Helicopter Tree Trimming](https://imgs.xkcd.com/comics/helicopter_tree_trimming.png)
 
-[Bank Exchange](https://xkcd.com/3336) — *Sadly, regulations prohibit them from accepting most idle games, but their coverage is otherwise pretty good--I got a huge payout when I found an old Windows drive with my Space Cadet Pinball high scores.*
+[Helicopter Tree Trimming](https://xkcd.com/3337) — *While 'laser eye surgery' was at one time a contender for the title, 'helicopter eye surgery' never made it far, as some quickly-halted experiments showed it was NOT the best way to do that.*
 <!--XKCD:END-->
