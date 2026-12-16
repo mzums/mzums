@@ -32,7 +32,7 @@
 ## XKCD for today
 
 <!--XKCD:START-->
-![Helicopter Tree Trimming](https://imgs.xkcd.com/comics/helicopter_tree_trimming.png)
+![Internet Friends](https://imgs.xkcd.com/comics/internet_friends.png)
 
-[Helicopter Tree Trimming](https://xkcd.com/3337) — *While 'laser eye surgery' was at one time a contender for the title, 'helicopter eye surgery' never made it far, as some quickly-halted experiments showed it was NOT the best way to do that.*
+[Internet Friends](https://xkcd.com/3338) — *Hello, internet friends.*
 <!--XKCD:END-->
