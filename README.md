@@ -32,7 +32,7 @@
 ## XKCD for today
 
 <!--XKCD:START-->
-![Internet Friends](https://imgs.xkcd.com/comics/internet_friends.png)
+![Monthly](https://imgs.xkcd.com/comics/monthly.png)
 
-[Internet Friends](https://xkcd.com/3338) — *Hello, internet friends.*
+[Monthly](https://xkcd.com/3339) — *I don't see why they say to do a test restore from backup so often. A lot of the time it doesn't work and we lose everything!*
 <!--XKCD:END-->
