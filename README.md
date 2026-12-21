@@ -32,7 +32,7 @@
 ## XKCD for today
 
 <!--XKCD:START-->
-![Monthly](https://imgs.xkcd.com/comics/monthly.png)
+![Landing Rockets](https://imgs.xkcd.com/comics/landing_rockets.png)
 
-[Monthly](https://xkcd.com/3339) — *I don't see why they say to do a test restore from backup so often. A lot of the time it doesn't work and we lose everything!*
+[Landing Rockets](https://xkcd.com/3340) — *It's just that it's not on the aerospace licensing exam for Earth, so we never had to learn it.*
 <!--XKCD:END-->
