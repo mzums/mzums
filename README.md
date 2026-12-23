@@ -32,7 +32,7 @@
 ## XKCD for today
 
 <!--XKCD:START-->
-![Landing Rockets](https://imgs.xkcd.com/comics/landing_rockets.png)
+![Observatory](https://imgs.xkcd.com/comics/observatory.png)
 
-[Landing Rockets](https://xkcd.com/3340) — *It's just that it's not on the aerospace licensing exam for Earth, so we never had to learn it.*
+[Observatory](https://xkcd.com/3341) — *And we keep having to swivel the telescope to avoid the sun. I'm gonna try to switch to the shift with lots of little stars instead of one big one.*
 <!--XKCD:END-->
