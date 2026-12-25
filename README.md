@@ -32,7 +32,7 @@
 ## XKCD for today
 
 <!--XKCD:START-->
-![Observatory](https://imgs.xkcd.com/comics/observatory.png)
+![Triple Slit Experiment](https://imgs.xkcd.com/comics/triple_slit_experiment.png)
 
-[Observatory](https://xkcd.com/3341) — *And we keep having to swivel the telescope to avoid the sun. I'm gonna try to switch to the shift with lots of little stars instead of one big one.*
+[Triple Slit Experiment](https://xkcd.com/3342) — *Finally, we can add a third slit to all our tiny experiments and stop having to worry about the stupid wavefunction.*
 <!--XKCD:END-->
