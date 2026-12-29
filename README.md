@@ -32,7 +32,7 @@
 ## XKCD for today
 
 <!--XKCD:START-->
-![Triple Slit Experiment](https://imgs.xkcd.com/comics/triple_slit_experiment.png)
+![Leap Seconds](https://imgs.xkcd.com/comics/leap_seconds.png)
 
-[Triple Slit Experiment](https://xkcd.com/3342) — *Finally, we can add a third slit to all our tiny experiments and stop having to worry about the stupid wavefunction.*
+[Leap Seconds](https://xkcd.com/3343) — *Authorities are planning to mitigate the damage by adding extra leap days; after February 394th, 2028, we'll be back on schedule.*
 <!--XKCD:END-->
