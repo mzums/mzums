@@ -32,7 +32,7 @@
 ## XKCD for today
 
 <!--XKCD:START-->
-![Leap Seconds](https://imgs.xkcd.com/comics/leap_seconds.png)
+![Full Control](https://imgs.xkcd.com/comics/full_control.png)
 
-[Leap Seconds](https://xkcd.com/3343) — *Authorities are planning to mitigate the damage by adding extra leap days; after February 394th, 2028, we'll be back on schedule.*
+[Full Control](https://xkcd.com/3344) — *Unfortunately, the correlation was exactly zero; the field of statistics is grappling with the news that the null hypothesis is correct after all.*
 <!--XKCD:END-->
